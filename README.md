@@ -32,8 +32,8 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
-- Live Site URL: [Add live site URL here](https://your-live-site-url.com)
+- Solution URL: [https://github.com/zMyo-gg/3column](https://github.com/zMyo-gg/3column)
+- Live Site URL: [https://zmyo-gg.github.io/3column/](https://zmyo-gg.github.io/3column/)
 
 ## My process
 
