@@ -1,0 +1,156 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Lexend Deca', sans-serif;
+    font-size: 15px;
+    min-height: 100vh;
+    background-color: hsl(0, 0%, 95%);
+    color: hsl(0, 0%, 0.75%);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    max-width: 920px;
+    width: 100%;
+    display: flex;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.card {
+    flex: 1;
+    padding: 48px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 500px;
+}
+
+.card-sedans {
+    background-color: hsl(31, 77%, 52%); /* Gold 500 */
+}
+
+.card-icon{
+    width: 64px;
+    height: 64px;
+    margin-bottom: 32px;
+}
+
+.card-title {
+    font-family: 'Big Shoulders Display';
+    font-size: 40px;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: hsl(0, 0%, 95%);
+    margin-bottom: 24px;
+    line-height: 1.2;
+}
+
+.card-description {
+    font-family: 'Lexend Deca', sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 1.6;
+    margin-bottom: 80px;
+    color: hsl(0, 0%, 95%);
+    flex-grow: 1;
+}
+
+.card-button {
+    font-family: 'Lexend Deca', sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+    padding: 12px 32px;
+    border: 2px solid hsl(0, 0%, 95%);
+    border-radius: 24px;
+    background-color: hsl(0, 0%, 95%);
+    cursor: pointer;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    transition: all 0.3s ease;
+    max-width: 146px;
+}
+
+.card-sedans .card-button {
+    color: hsl(31, 77%, 52%);
+}
+
+.card-sedans .card-button:hover {
+    background-color: transparent;
+    color: hsl(0, 0%, 95%);
+    border-color: hsl(0, 0%, 95%);
+}
+
+.card-suvs {
+    background-color: hsl(184, 100%, 22%); 
+}
+
+.card-suvs .card-button {
+    color: hsl(184, 100%, 22%);
+}
+.card-suvs .card-button:hover {
+    background-color: transparent;
+    color: hsl(0, 0%, 95%);
+    border-color: hsl(0, 0%, 95%);
+}
+.card-luxury {
+    background-color: hsl(179, 100%, 13%);
+}
+.card-luxury .card-button {
+    color: hsl(179, 100%, 13%);
+}
+.card-luxury .card-button:hover {
+    background-color: transparent;
+    color: hsl(0, 0%, 95%);
+    border-color: hsl(0, 0%, 95%);
+}
+
+.attribution {
+    font-size: 11px;
+    text-align: center;
+    margin-top: 32px;
+    color: hsl(0, 0%, 20%);
+}
+
+.attribution a {
+    color: hsl(31, 77%, 52%);
+    text-decoration: none;
+}
+
+.attribution a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+    body {
+        padding: 88px 24px 24px;
+        justify-content: flex-start;
+    }
+
+}
+
+@media (max-width:375px) {
+    body {
+        padding: 58px 20px 20px;
+    }
+
+    .container {
+        flex-direction: column;
+        max-width: 100%;
+    }
+
+    .card {
+        padding: 40px 32px;
+    }
+
+}
